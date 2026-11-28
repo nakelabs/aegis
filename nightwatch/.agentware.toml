@@ -1,0 +1,7 @@
+[project]
+name = "Aegis"
+track = "Developer Workflow"
+pitch = "Autonomous on-call reliability agent with code-enforced capability boundaries, indirect prompt-injection defense, and an out-of-process OS kill switch."
+license = "MIT"
+python = ">=3.10"
+entrypoint = "python run.py"
